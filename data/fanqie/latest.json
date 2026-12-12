@@ -1,32 +1,31 @@
 {
-  "update_time": "2026-12-11 22:47:27",
-  "update_date": "2026-12-11",
+  "update_time": "2026-12-12 22:35:31",
+  "update_date": "2026-12-12",
   "total_count": 50,
   "source": "番茄小说书库·最热榜",
   "source_url": "https://fanqienovel.com/library?enter_from=menu",
   "platform": "fanqie",
   "platform_name": "番茄小说",
   "tag_stats": {
-    "悬疑脑洞": 9,
+    "悬疑脑洞": 10,
     "传统玄幻": 3,
     "玄幻脑洞": 5,
     "都市高武": 9,
     "科幻末世": 2,
-    "都市脑洞": 7,
+    "都市脑洞": 5,
     "豪门总裁": 1,
-    "历史古代": 1,
+    "历史古代": 2,
     "都市日常": 4,
     "游戏体育": 1,
+    "悬疑灵异": 4,
     "大小姐": 1,
-    "悬疑灵异": 3,
-    "都市种田": 1,
     "西方奇幻": 1,
     "男频衍生": 1,
-    "抗战谍战": 1
+    "都市修真": 1
   },
   "gender_stats": {
-    "男频": 46,
-    "女频": 4
+    "男频": 47,
+    "女频": 3
   },
   "books": [
     {
@@ -51,10 +50,10 @@
       ],
       "abstract": "【评分刚出后面会涨，无限流+微惊悚+原创副本+无女主】一栋屹立在永夜中的大楼，一群被困于楼中的玩家。...",
       "status": "连载中",
-      "thumb_url": "https://p3-novel-sign.byteimg.com/novel-pic/p2o135c18d299e3ccd6a99b2d0ab54f036c~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797087141&x-signature=QObKAn367mshZXAXRFH4rMFCYVM%3D",
+      "thumb_url": "https://p6-novel-sign.byteimg.com/novel-pic/p2o135c18d299e3ccd6a99b2d0ab54f036c~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797172865&x-signature=AMIIuciUL69NZRbTffbc%2Fn60bI0%3D",
       "book_url": "https://fanqienovel.com/page/7617740782291651646",
       "rank_change": 0,
-      "history_days": 73
+      "history_days": 74
     },
     {
       "rank": 2,
@@ -63,16 +62,25 @@
       "author": "芝士黑桃",
       "gender": "男频",
       "primary_tag": "悬疑脑洞",
-      "secondary_tags": [],
+      "secondary_tags": [
+        "灵异",
+        "无女主",
+        "开局",
+        "惊悚游戏"
+      ],
       "all_tags": [
-        "悬疑脑洞"
+        "悬疑脑洞",
+        "灵异",
+        "无女主",
+        "开局",
+        "惊悚游戏"
       ],
       "abstract": "【古法手搓无ai+无女主+微恐】恐怖游戏降临！林夜穿越至此，被选中参与全球恐怖游戏设计。本想掏出“鬼...",
       "status": "连载中",
-      "thumb_url": "https://p9-novel-sign.byteimg.com/novel-pic/p2o3f9f0ff2f9bb5c4995a3894be7282ab5~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797087143&x-signature=5zQTYbPxPG5yheo72QDEN6e45t4%3D",
+      "thumb_url": "https://p9-novel-sign.byteimg.com/novel-pic/p2o3f9f0ff2f9bb5c4995a3894be7282ab5~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797172867&x-signature=U%2BlHF%2FgThVV054Bm6U6T1UG3iZ0%3D",
       "book_url": "https://fanqienovel.com/page/7692412234982493208",
       "rank_change": 0,
-      "history_days": 35
+      "history_days": 36
     },
     {
       "rank": 3,
@@ -94,10 +102,10 @@
       ],
       "abstract": "世间生灵，体生异骨，可铭刻承载诸多灵妙之法，执掌伟力，化火引风，叱雷吒电，吞日摘星，镇魔囚神。此为，...",
       "status": "连载中",
-      "thumb_url": "https://p9-novel-sign.byteimg.com/novel-pic/p2o6f70f2cb2f4ff3adff8ccc52e8a38d46~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797087144&x-signature=CwEg%2BWe2q%2FLG8nRsLcGmDYE0erQ%3D",
+      "thumb_url": "https://p6-novel-sign.byteimg.com/novel-pic/p2o6f70f2cb2f4ff3adff8ccc52e8a38d46~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797172868&x-signature=c9wSWsgoKbItEAyPXi9J8TMJvQc%3D",
       "book_url": "https://fanqienovel.com/page/7665193065501445145",
       "rank_change": 0,
-      "history_days": 135
+      "history_days": 136
     },
     {
       "rank": 4,
@@ -121,10 +129,10 @@
       ],
       "abstract": "【智战+微恐+无限流】死亡高考降临，三千万考生被拉进地狱。当考题被替换成各种恐怖片和灾难场景，活下去...",
       "status": "连载中",
-      "thumb_url": "https://p9-novel-sign.byteimg.com/novel-pic/p2oc1cad58a1611faa3ce1bff953296036f~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797087145&x-signature=HyU0SeTYhh4KY7kXxr%2FftdTvFnQ%3D",
+      "thumb_url": "https://p9-novel-sign.byteimg.com/novel-pic/p2oc1cad58a1611faa3ce1bff953296036f~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797172869&x-signature=OEWfbmvzqSltW%2BaEDVtvzKNWJpY%3D",
       "book_url": "https://fanqienovel.com/page/7623686597409508376",
       "rank_change": 0,
-      "history_days": 143
+      "history_days": 144
     },
     {
       "rank": 5,
@@ -133,16 +141,25 @@
       "author": "道不易",
       "gender": "男频",
       "primary_tag": "玄幻脑洞",
-      "secondary_tags": [],
+      "secondary_tags": [
+        "穿越",
+        "网游",
+        "架空",
+        "升级流"
+      ],
       "all_tags": [
-        "玄幻脑洞"
+        "玄幻脑洞",
+        "穿越",
+        "网游",
+        "架空",
+        "升级流"
       ],
       "abstract": "【神域降临全球】职业打金人杨凌只是想在「神域」这款游戏里放松放松，结果却发现这里环境恶劣，无法离线。...",
       "status": "连载中",
-      "thumb_url": "https://p3-novel-sign.byteimg.com/novel-pic/p2oe517b47077b6004f7a08345823dac7ed~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797087147&x-signature=dotVYgM664LAJLzbe3mqstjQZ%2Bc%3D",
+      "thumb_url": "https://p9-novel-sign.byteimg.com/novel-pic/p2oe517b47077b6004f7a08345823dac7ed~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797172871&x-signature=KeMB5vwIeRKdo4OR6JOJaa%2FGhkA%3D",
       "book_url": "https://fanqienovel.com/page/7590221243043826712",
       "rank_change": 0,
-      "history_days": 207
+      "history_days": 208
     },
     {
       "rank": 6,
@@ -151,16 +168,25 @@
       "author": "杀虫队队员",
       "gender": "男频",
       "primary_tag": "悬疑脑洞",
-      "secondary_tags": [],
+      "secondary_tags": [
+        "推理",
+        "无限流",
+        "求生",
+        "末日求生"
+      ],
       "all_tags": [
-        "悬疑脑洞"
+        "悬疑脑洞",
+        "推理",
+        "无限流",
+        "求生",
+        "末日求生"
       ],
       "abstract": "24年番茄年度巅峰榜TOP1 | 2024 年度“中国网络文学影响力榜” | 2024 年度“中国好...",
       "status": "完结",
-      "thumb_url": "https://p9-novel-sign.byteimg.com/novel-pic/4900f950c7af7f82fdc14cf528e0e288~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797087148&x-signature=Ot7mylvlX5zXTdPZwMVuL5WCgcQ%3D",
+      "thumb_url": "https://p9-novel-sign.byteimg.com/novel-pic/4900f950c7af7f82fdc14cf528e0e288~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797172873&x-signature=6N8kJtqDfCf33JosaJeHzYV%2BzQQ%3D",
       "book_url": "https://fanqienovel.com/page/7143038691944959011",
       "rank_change": 0,
-      "history_days": 228
+      "history_days": 229
     },
     {
       "rank": 7,
@@ -178,10 +204,10 @@
       ],
       "abstract": "《斩神》作家三九音域全新力作  | 澳门国际科幻奖最佳科幻网络文学 | 逆转时代的中式怪诞巨作赤色流...",
       "status": "完结",
-      "thumb_url": "https://p3-novel-sign.byteimg.com/novel-pic/p2o99ffbfd13492eb9953715959db26ed9b~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797087150&x-signature=AUDnFL0P6X5jqDiZxnTjr1XWWnA%3D",
+      "thumb_url": "https://p3-novel-sign.byteimg.com/novel-pic/p2o99ffbfd13492eb9953715959db26ed9b~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797172875&x-signature=5qPxnPIc0BnlJ15hoDOL2FBfmwk%3D",
       "book_url": "https://fanqienovel.com/page/7276384138653862966",
       "rank_change": 0,
-      "history_days": 228
+      "history_days": 229
     },
     {
       "rank": 8,
@@ -205,10 +231,10 @@
       ],
       "abstract": "穿越废土，苏默成了沧墟方舟最底层的游民。本以为能靠着搓子弹的手艺安安稳稳过日子，却不想搓着搓着，就成...",
       "status": "连载中",
-      "thumb_url": "https://p3-novel-sign.byteimg.com/novel-pic/p2od602e347311eeb40b752cb5d80db1ab1~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797087152&x-signature=CPUiJgPUvUJ9FMA5qx2JieGGrVY%3D",
+      "thumb_url": "https://p6-novel-sign.byteimg.com/novel-pic/p2od602e347311eeb40b752cb5d80db1ab1~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797172876&x-signature=w5iXfxYkNi8atLklGNAZ2eVgtyQ%3D",
       "book_url": "https://fanqienovel.com/page/7681239069396831294",
       "rank_change": 0,
-      "history_days": 22
+      "history_days": 23
     },
     {
       "rank": 9,
@@ -232,40 +258,13 @@
       ],
       "abstract": "【已签实体出版】【非常规上交文，聚焦主角人物成长与国家双向奔赴】好消息！有系统！坏消息！系统貌似出b...",
       "status": "连载中",
-      "thumb_url": "https://p6-novel-sign.byteimg.com/novel-pic/p2o4d282abdaf4117792b83f7f4c851c914~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797087153&x-signature=nGtASs5Bj7%2BjvQHcfJepmOKAmDM%3D",
+      "thumb_url": "https://p9-novel-sign.byteimg.com/novel-pic/p2o4d282abdaf4117792b83f7f4c851c914~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797172877&x-signature=AHo2NH3gHjdfonpT0kP%2F8gZ2VDI%3D",
       "book_url": "https://fanqienovel.com/page/7650499837250522137",
       "rank_change": 0,
-      "history_days": 123
+      "history_days": 124
     },
     {
       "rank": 10,
-      "book_id": "7636702239288986649",
-      "book_name": "文字武侠：开局破庙夜会帮主夫人",
-      "author": "我想下海",
-      "gender": "男频",
-      "primary_tag": "玄幻脑洞",
-      "secondary_tags": [
-        "无女主",
-        "架空",
-        "开局",
-        "高武世界"
-      ],
-      "all_tags": [
-        "玄幻脑洞",
-        "无女主",
-        "架空",
-        "开局",
-        "高武世界"
-      ],
-      "abstract": "【文字游戏】【影响现实】【高武】【无女主多女人】陈玄无意之间接触了一款文字类的‘游戏’《武道》，他惊...",
-      "status": "连载中",
-      "thumb_url": "https://p3-novel-sign.byteimg.com/novel-pic/p2o48044b67580cce64e26df7c28cad7234~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797087154&x-signature=22HSuRtgt4M3sucG07BpOS4FEV0%3D",
-      "book_url": "https://fanqienovel.com/page/7636702239288986649",
-      "rank_change": 0,
-      "history_days": 125
-    },
-    {
-      "rank": 11,
       "book_id": "7678699063050505278",
       "book_name": "全民领主：抽到人族，但来自战锤",
       "author": "幽思长存",
@@ -286,13 +285,13 @@
       ],
       "abstract": "（评分刚出，包涨的~）【战锤+钢铁洪流+轻松反差+无敌横推+种田】全民领主时代，万族争霸，开拓星河！...",
       "status": "连载中",
-      "thumb_url": "https://p3-novel-sign.byteimg.com/novel-pic/p2o117ec130b587a4f3ca3dfb899794f741~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797087156&x-signature=Ggpq5wzoB42%2Fg0c5OsJAggxdE7Y%3D",
+      "thumb_url": "https://p6-novel-sign.byteimg.com/novel-pic/p2o117ec130b587a4f3ca3dfb899794f741~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797172879&x-signature=Ou1TzN1B6melbzps3u9%2BRIBcsF4%3D",
       "book_url": "https://fanqienovel.com/page/7678699063050505278",
-      "rank_change": 2,
-      "history_days": 18
+      "rank_change": 1,
+      "history_days": 19
     },
     {
-      "rank": 12,
+      "rank": 11,
       "book_id": "7346057588347259929",
       "book_name": "序列：吃神者",
       "author": "不要大脑要小脑",
@@ -311,10 +310,37 @@
       ],
       "abstract": "【番茄2026年度男频人气作者第一名 已出版质量保证，架空高武+群像权谋+不套娃慢节奏大设定+都说越...",
       "status": "连载中",
-      "thumb_url": "https://p6-novel-sign.byteimg.com/novel-pic/p2o43da4425bd3b338cef72fa545aaff9c1~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797087157&x-signature=SlJRcXY32O8jYmg%2BlpYFphFW0NA%3D",
+      "thumb_url": "https://p6-novel-sign.byteimg.com/novel-pic/p2o43da4425bd3b338cef72fa545aaff9c1~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797172880&x-signature=nb4cb31j2SOd%2B%2BVharsD0Hb3ur8%3D",
       "book_url": "https://fanqienovel.com/page/7346057588347259929",
-      "rank_change": -1,
-      "history_days": 212
+      "rank_change": 1,
+      "history_days": 213
+    },
+    {
+      "rank": 12,
+      "book_id": "7636702239288986649",
+      "book_name": "文字武侠：开局破庙夜会帮主夫人",
+      "author": "我想下海",
+      "gender": "男频",
+      "primary_tag": "玄幻脑洞",
+      "secondary_tags": [
+        "无女主",
+        "架空",
+        "开局",
+        "高武世界"
+      ],
+      "all_tags": [
+        "玄幻脑洞",
+        "无女主",
+        "架空",
+        "开局",
+        "高武世界"
+      ],
+      "abstract": "【文字游戏】【影响现实】【高武】【无女主多女人】陈玄无意之间接触了一款文字类的‘游戏’《武道》，他惊...",
+      "status": "连载中",
+      "thumb_url": "https://p6-novel-sign.byteimg.com/novel-pic/p2o48044b67580cce64e26df7c28cad7234~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797172882&x-signature=poI66mXKcvHbdGYo3aZ8iU0r6Zs%3D",
+      "book_url": "https://fanqienovel.com/page/7636702239288986649",
+      "rank_change": -2,
+      "history_days": 126
     },
     {
       "rank": 13,
@@ -338,10 +364,10 @@
       ],
       "abstract": "「撒娇精x斯文败类｜先婚后爱」穿书第一天，阮玉真就知道自己活不过大结局。她穿成冒领男主救命恩情的恶毒...",
       "status": "完结",
-      "thumb_url": "https://p6-novel-sign.byteimg.com/novel-pic/p2o1c09de59e220be15f5315b36f76ba035~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797087159&x-signature=U2UcO0Tj8zynqoaBkhqz%2Fqw6jkA%3D",
+      "thumb_url": "https://p6-novel-sign.byteimg.com/novel-pic/p2o1c09de59e220be15f5315b36f76ba035~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797172883&x-signature=seEQLl7uRPjjEWh3JcEWvH7OLxM%3D",
       "book_url": "https://fanqienovel.com/page/7675413202804411416",
-      "rank_change": -1,
-      "history_days": 30
+      "rank_change": 0,
+      "history_days": 31
     },
     {
       "rank": 14,
@@ -365,10 +391,10 @@
       ],
       "abstract": "宋末年，烽火连天。一支执行任务的现代五人小队，意外坠入时空隧道，全员携械穿越到大宋。队长林昭 —— ...",
       "status": "连载中",
-      "thumb_url": "https://p9-novel-sign.byteimg.com/novel-pic/p2oebea03312bde0ac26f4830d0681713eb~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797087160&x-signature=Ff%2Fjr2MVZ0yRkDQhlpbPErqsKzk%3D",
+      "thumb_url": "https://p9-novel-sign.byteimg.com/novel-pic/p2oebea03312bde0ac26f4830d0681713eb~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797172885&x-signature=B60sg0s8k%2FQEP%2FBoR0Qc7b8AdtM%3D",
       "book_url": "https://fanqienovel.com/page/7616151491132279832",
       "rank_change": 0,
-      "history_days": 43
+      "history_days": 44
     },
     {
       "rank": 15,
@@ -388,10 +414,10 @@
       ],
       "abstract": "高山县三任县长皆离奇惨死，身为转业军人的林英临危受命，成为高山县新一任公安局长，是成为黑恶势力的保护...",
       "status": "连载中",
-      "thumb_url": "https://p9-novel-sign.byteimg.com/novel-pic/p2o9f64cfee28dfd70f0d988d6ac0edd999~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797087161&x-signature=EX%2B1q9N0j6LA3nFGVbcoDDzr9YY%3D",
+      "thumb_url": "https://p9-novel-sign.byteimg.com/novel-pic/p2o9f64cfee28dfd70f0d988d6ac0edd999~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797172886&x-signature=MuGv%2BmPXmQqpuBmBaWeXCjmCOvI%3D",
       "book_url": "https://fanqienovel.com/page/7646327973087300670",
       "rank_change": 0,
-      "history_days": 111
+      "history_days": 112
     },
     {
       "rank": 16,
@@ -411,10 +437,10 @@
       ],
       "abstract": "番茄小说进站必读爆款 | 爆款动漫《斩神》原著 | 中国网络文学影响力榜IP影响力 | 2023年度...",
       "status": "完结",
-      "thumb_url": "https://p6-novel-sign.byteimg.com/novel-pic/c5397e4a514736bb1c6754663dbee3db~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797087163&x-signature=kS8eet4X0zrQzt7R%2B5mS1st5owo%3D",
+      "thumb_url": "https://p6-novel-sign.byteimg.com/novel-pic/c5397e4a514736bb1c6754663dbee3db~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797172888&x-signature=o1eL%2FxmmCzg75NfpzDhSh8T6w3g%3D",
       "book_url": "https://fanqienovel.com/page/6982529841564224526",
-      "rank_change": 1,
-      "history_days": 228
+      "rank_change": 0,
+      "history_days": 229
     },
     {
       "rank": 17,
@@ -438,10 +464,10 @@
       ],
       "abstract": "“如果给你三袋面包，你需要在以下选择中选择一项，你会选择……”“A：战胜C-302型末世蟑螂。”“B...",
       "status": "连载中",
-      "thumb_url": "https://p6-novel-sign.byteimg.com/novel-pic/p2ob5329c98d17ef9dd7198fa71fe6c5719~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797087165&x-signature=Wl06Gk1D8GBjk4uOI01yu4S1ppg%3D",
+      "thumb_url": "https://p6-novel-sign.byteimg.com/novel-pic/p2ob5329c98d17ef9dd7198fa71fe6c5719~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797172890&x-signature=%2BQbKy6y6izsKKtjLoQtxahmEIMA%3D",
       "book_url": "https://fanqienovel.com/page/7663700682670623768",
-      "rank_change": 1,
-      "history_days": 70
+      "rank_change": 0,
+      "history_days": 71
     },
     {
       "rank": 18,
@@ -465,13 +491,38 @@
       ],
       "abstract": "慈航大舞台，没挂你别来。陈风穿越异世界，发现这里的Boss简直阴到没边。“先去新手村发育一下。”“哈...",
       "status": "连载中",
-      "thumb_url": "https://p3-novel-sign.byteimg.com/novel-pic/p2oa1f371e1c298df2bfd6303b02eb719f4~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797087166&x-signature=laaLdz%2BZX0pIuGvm0XGeT769nRM%3D",
+      "thumb_url": "https://p3-novel-sign.byteimg.com/novel-pic/p2oa1f371e1c298df2bfd6303b02eb719f4~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797172891&x-signature=bbke%2FhVuaIkZvEoxDTzc75rJvH8%3D",
       "book_url": "https://fanqienovel.com/page/7552067105378536473",
-      "rank_change": -2,
-      "history_days": 160
+      "rank_change": 0,
+      "history_days": 161
     },
     {
       "rank": 19,
+      "book_id": "7697291286692252697",
+      "book_name": "中奖一个亿，回县城躺平香艳人生",
+      "author": "会飞的猪zz",
+      "gender": "男频",
+      "primary_tag": "都市脑洞",
+      "secondary_tags": [
+        "神豪",
+        "多女主",
+        "打脸"
+      ],
+      "all_tags": [
+        "都市脑洞",
+        "神豪",
+        "多女主",
+        "打脸"
+      ],
+      "abstract": "陈言原本是一个在大城市工作的996牛马。可一张一个亿的彩票改变了他的人生。他本打算辞掉工作回老家县城...",
+      "status": "连载中",
+      "thumb_url": "https://p6-novel-sign.byteimg.com/novel-pic/p2o67120c595c69978a58900f4433eb11d1~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797172893&x-signature=FUKVW2X0w91atwO%2BTw%2BTACPeIM0%3D",
+      "book_url": "https://fanqienovel.com/page/7697291286692252697",
+      "rank_change": 31,
+      "history_days": 4
+    },
+    {
+      "rank": 20,
       "book_id": "7361653460183288894",
       "book_name": "游戏入侵：抢男女主机缘会上瘾诶",
       "author": "猫不秃",
@@ -488,62 +539,37 @@
       ],
       "abstract": "【游戏入侵+无cp+升级流+独狼+游戏】（又名：游戏入侵）虞寻歌重生后第一件事就是回家给弟弟灌了瓶白...",
       "status": "完结",
-      "thumb_url": "https://p6-novel-sign.byteimg.com/novel-pic/p2o7508a4ba13021b13b06776b2c864ec06~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797087167&x-signature=tSCxursaPYC1bGo2%2BJfX95caUq8%3D",
+      "thumb_url": "https://p3-novel-sign.byteimg.com/novel-pic/p2o7508a4ba13021b13b06776b2c864ec06~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797172894&x-signature=olN9OQpElahqI%2F9LSG1bsvxOQ2s%3D",
       "book_url": "https://fanqienovel.com/page/7361653460183288894",
-      "rank_change": 1,
-      "history_days": 228
-    },
-    {
-      "rank": 20,
-      "book_id": "7678746037451770905",
-      "book_name": "穿成强取豪夺哑巴男主的作精女友",
-      "author": "叶不鸿",
-      "gender": "女频",
-      "primary_tag": "大小姐",
-      "secondary_tags": [
-        "豪门总裁",
-        "现代言情",
-        "豪门世家",
-        "作精"
-      ],
-      "all_tags": [
-        "大小姐",
-        "豪门总裁",
-        "现代言情",
-        "豪门世家",
-        "作精"
-      ],
-      "abstract": "【作精大小姐×缄默症高岭之花】（久别重逢+女配+克制疯批+高岭之花为爱当三）林听是京圈出了名的作精大...",
-      "status": "完结",
-      "thumb_url": "https://p3-novel-sign.byteimg.com/novel-pic/p2o936027128123608eddcc428442f67ad0~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797087169&x-signature=ObIpznAv1drf%2Bw%2FbRojjdDlZvS0%3D",
-      "book_url": "https://fanqienovel.com/page/7678746037451770905",
       "rank_change": -1,
-      "history_days": 20
+      "history_days": 229
     },
     {
       "rank": 21,
-      "book_id": "7138249318909086727",
-      "book_name": "天渊",
-      "author": "沐潇三生",
+      "book_id": "7705411586952793113",
+      "book_name": "穿越百年，异世界被上交了？",
+      "author": "乘马倚斜桥",
       "gender": "男频",
-      "primary_tag": "传统玄幻",
+      "primary_tag": "玄幻脑洞",
       "secondary_tags": [
-        "腹黑",
-        "架空",
-        "东方玄幻"
+        "穿越",
+        "诸天万界",
+        "天才",
+        "多女主"
       ],
       "all_tags": [
-        "传统玄幻",
-        "腹黑",
-        "架空",
-        "东方玄幻"
+        "玄幻脑洞",
+        "穿越",
+        "诸天万界",
+        "天才",
+        "多女主"
       ],
-      "abstract": "（实体书已出版，网上可购买）百年前，陈青源进入了一个名为天渊的禁区，魂灯熄灭，世人皆认为他死了。今日...",
+      "abstract": "（评分刚出，后面会涨……应该？）【无敌】+【多女主、主角收集癖】+【多世界（蓝星灵气复苏、修仙、魔法...",
       "status": "连载中",
-      "thumb_url": "https://p3-novel-sign.byteimg.com/novel-pic/3dbc7be59148237e1cea0ff8afa65cc0~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797087170&x-signature=aRCxNxK5FcUt%2B9wSnm0MF372le4%3D",
-      "book_url": "https://fanqienovel.com/page/7138249318909086727",
-      "rank_change": 0,
-      "history_days": 228
+      "thumb_url": "https://p3-novel-sign.byteimg.com/novel-pic/p2o85d5b63854597659bef4f29918f5a131~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797172896&x-signature=gYPf92mzOZJ%2BL6tisGqz2uedO3U%3D",
+      "book_url": "https://fanqienovel.com/page/7705411586952793113",
+      "rank_change": 6,
+      "history_days": 5
     },
     {
       "rank": 22,
@@ -567,13 +593,61 @@
       ],
       "abstract": "【死亡游戏】 【轻微群像】 【不圣母】 【内测转公测】 【无敌爽】 【多女主】某大学金融一班沦为噩梦...",
       "status": "连载中",
-      "thumb_url": "https://p6-novel-sign.byteimg.com/novel-pic/p2o269675f99a1a2cf70a9f32eb5c9baa1f~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797087172&x-signature=Eu%2BqVQrf92VwDP36zVrg2VoEMkk%3D",
+      "thumb_url": "https://p9-novel-sign.byteimg.com/novel-pic/p2o269675f99a1a2cf70a9f32eb5c9baa1f~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797172897&x-signature=dU1V7tT5iDPWO87kIeggT318fVg%3D",
       "book_url": "https://fanqienovel.com/page/7688442154821094424",
-      "rank_change": 2,
-      "history_days": 29
+      "rank_change": 0,
+      "history_days": 30
     },
     {
       "rank": 23,
+      "book_id": "7501902210347830334",
+      "book_name": "公考逆袭：从面试开始一路攀登",
+      "author": "元明小阳",
+      "gender": "男频",
+      "primary_tag": "都市日常",
+      "secondary_tags": [
+        "重生",
+        "仕途"
+      ],
+      "all_tags": [
+        "都市日常",
+        "重生",
+        "仕途"
+      ],
+      "abstract": "人情似纸张张薄，世事如棋局局新，李修远从基层开始做起，带着一颗想要追求进步的心，一步一个脚印，步步登...",
+      "status": "连载中",
+      "thumb_url": "https://p9-novel-sign.byteimg.com/novel-pic/18712da583cf3f95b76697cac7980c90~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797172898&x-signature=ESNgSiXN7Dspu%2FSrbsBH5bYYqL4%3D",
+      "book_url": "https://fanqienovel.com/page/7501902210347830334",
+      "rank_change": 1,
+      "history_days": 213
+    },
+    {
+      "rank": 24,
+      "book_id": "7138249318909086727",
+      "book_name": "天渊",
+      "author": "沐潇三生",
+      "gender": "男频",
+      "primary_tag": "传统玄幻",
+      "secondary_tags": [
+        "腹黑",
+        "架空",
+        "东方玄幻"
+      ],
+      "all_tags": [
+        "传统玄幻",
+        "腹黑",
+        "架空",
+        "东方玄幻"
+      ],
+      "abstract": "（实体书已出版，网上可购买）百年前，陈青源进入了一个名为天渊的禁区，魂灯熄灭，世人皆认为他死了。今日...",
+      "status": "连载中",
+      "thumb_url": "https://p3-novel-sign.byteimg.com/novel-pic/3dbc7be59148237e1cea0ff8afa65cc0~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797172900&x-signature=%2FOFclRB%2BeFwNJXJbWqWJO6Y0xpg%3D",
+      "book_url": "https://fanqienovel.com/page/7138249318909086727",
+      "rank_change": -3,
+      "history_days": 229
+    },
+    {
+      "rank": 25,
       "book_id": "6883748331202284558",
       "book_name": "惊鸿",
       "author": "一夕烟雨",
@@ -592,111 +666,40 @@
       ],
       "abstract": "【实体书已全网发售，各大渠道均可购买】『传统玄幻』『非后宫』九州大地有一楼，名为《烟雨楼》，烟雨楼主...",
       "status": "连载中",
-      "thumb_url": "https://p3-novel-sign.byteimg.com/novel-pic/p2oe5408c5e3eb3887717a54f09e24ad33f~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797087173&x-signature=rGDaXPuTKU9lQumBuZ3gWc2Mupo%3D",
+      "thumb_url": "https://p9-novel-sign.byteimg.com/novel-pic/p2oe5408c5e3eb3887717a54f09e24ad33f~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797172902&x-signature=7Au0KGOla3hElu2XeP%2FNHz8mn28%3D",
       "book_url": "https://fanqienovel.com/page/6883748331202284558",
-      "rank_change": -1,
-      "history_days": 228
-    },
-    {
-      "rank": 24,
-      "book_id": "7501902210347830334",
-      "book_name": "公考逆袭：从面试开始一路攀登",
-      "author": "元明小阳",
-      "gender": "男频",
-      "primary_tag": "都市日常",
-      "secondary_tags": [
-        "重生",
-        "仕途"
-      ],
-      "all_tags": [
-        "都市日常",
-        "重生",
-        "仕途"
-      ],
-      "abstract": "人情似纸张张薄，世事如棋局局新，李修远从基层开始做起，带着一颗想要追求进步的心，一步一个脚印，步步登...",
-      "status": "连载中",
-      "thumb_url": "https://p9-novel-sign.byteimg.com/novel-pic/18712da583cf3f95b76697cac7980c90~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797087175&x-signature=OByp4rC7O8PUpiHZfLyp7v9qacg%3D",
-      "book_url": "https://fanqienovel.com/page/7501902210347830334",
-      "rank_change": 1,
-      "history_days": 212
-    },
-    {
-      "rank": 25,
-      "book_id": "7691278216752811033",
-      "book_name": "我全身瘫痪，系统让我锻炼身体？",
-      "author": "可怜的杰瑞",
-      "gender": "男频",
-      "primary_tag": "都市高武",
-      "secondary_tags": [
-        "系统",
-        "穿越",
-        "都市异能"
-      ],
-      "all_tags": [
-        "都市高武",
-        "系统",
-        "穿越",
-        "都市异能"
-      ],
-      "abstract": "【高武+超凡+异能大杂烩+系统】【刚开分，会涨的】陈尘一不小心穿越到了全民超凡世界。坏消息:全身瘫痪...",
-      "status": "连载中",
-      "thumb_url": "https://p3-novel-sign.byteimg.com/novel-pic/p2oefbb4ba4373c64c6290f2a9e3a536789~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797087177&x-signature=bAPj6FSr0l756z0IBDA4M7DAK%2BY%3D",
-      "book_url": "https://fanqienovel.com/page/7691278216752811033",
-      "rank_change": 1,
-      "history_days": 14
+      "rank_change": -2,
+      "history_days": 229
     },
     {
       "rank": 26,
-      "book_id": "7670623561408597016",
-      "book_name": "放弃顶级选调，你说想要去乡镇？",
-      "author": "我饿饿饿饿饿了",
+      "book_id": "7701746603899505689",
+      "book_name": "我的植物人老婆醒后，咋成病娇了",
+      "author": "三桂今天只想摆烂",
       "gender": "男频",
-      "primary_tag": "都市日常",
+      "primary_tag": "都市脑洞",
       "secondary_tags": [
-        "重生",
-        "仕途"
+        "赘婿",
+        "穿越",
+        "多女主",
+        "反派"
       ],
       "all_tags": [
-        "都市日常",
-        "重生",
-        "仕途"
+        "都市脑洞",
+        "赘婿",
+        "穿越",
+        "多女主",
+        "反派"
       ],
-      "abstract": "[评分刚出，懂得都懂。100%纯手搓！200万字正在连载同类型作品保障！]重回2005前世，苏鸣按部...",
+      "abstract": "【穿书反派＋病娇女主＋偷听心声＋修罗场】穿成植物人女总裁的协议赘婿，为了避免老婆醒来后被秋后算账，楚...",
       "status": "连载中",
-      "thumb_url": "https://p6-novel-sign.byteimg.com/novel-pic/p2o16ef8fe673948eee0d5053ada1ce6647~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797087178&x-signature=wdBqp1bDTYUll%2B9%2BklqZHLE6wvI%3D",
-      "book_url": "https://fanqienovel.com/page/7670623561408597016",
-      "rank_change": 1,
-      "history_days": 7
+      "thumb_url": "https://p3-novel-sign.byteimg.com/novel-pic/p2o321501882abd386376078e6b9f50a712~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797172904&x-signature=Lbo8uy9fuwLnhvR2s0x9wL4fDHE%3D",
+      "book_url": "https://fanqienovel.com/page/7701746603899505689",
+      "rank_change": 6,
+      "history_days": 6
     },
     {
       "rank": 27,
-      "book_id": "7705411586952793113",
-      "book_name": "穿越百年，异世界被上交了？",
-      "author": "乘马倚斜桥",
-      "gender": "男频",
-      "primary_tag": "玄幻脑洞",
-      "secondary_tags": [
-        "穿越",
-        "诸天万界",
-        "天才",
-        "多女主"
-      ],
-      "all_tags": [
-        "玄幻脑洞",
-        "穿越",
-        "诸天万界",
-        "天才",
-        "多女主"
-      ],
-      "abstract": "（评分刚出，后面会涨……应该？）【无敌】+【多女主、主角收集癖】+【多世界（蓝星灵气复苏、修仙、魔法...",
-      "status": "连载中",
-      "thumb_url": "https://p3-novel-sign.byteimg.com/novel-pic/p2o85d5b63854597659bef4f29918f5a131~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797087179&x-signature=d7VHQttjcnPkPFlEzQz114cRI8Q%3D",
-      "book_url": "https://fanqienovel.com/page/7705411586952793113",
-      "rank_change": -4,
-      "history_days": 4
-    },
-    {
-      "rank": 28,
       "book_id": "7087872099557051400",
       "book_name": "我以狐仙镇百鬼",
       "author": "紫梦游龙",
@@ -717,13 +720,13 @@
       ],
       "abstract": "我出生那天，在我家院子周围落下了十九道雷，有个算命先生说，我是天生妖胎，一生命犯十八劫，不是别人死就...",
       "status": "连载中",
-      "thumb_url": "https://p9-novel-sign.byteimg.com/novel-pic/05cb5f60d9bea6c19a94f9a27a763ce7~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797087181&x-signature=qLVi4vxLVVUEPhbEYPz%2Bw2CMl6Y%3D",
+      "thumb_url": "https://p9-novel-sign.byteimg.com/novel-pic/05cb5f60d9bea6c19a94f9a27a763ce7~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797172905&x-signature=NdUrrEBN9%2FEmwphZN8INx9QlzLE%3D",
       "book_url": "https://fanqienovel.com/page/7087872099557051400",
       "rank_change": 1,
-      "history_days": 228
+      "history_days": 229
     },
     {
-      "rank": 29,
+      "rank": 28,
       "book_id": "7694181965406161982",
       "book_name": "撞见黑白无常后，我成了走阴人",
       "author": "亓宜",
@@ -740,10 +743,37 @@
       ],
       "abstract": "【渡魂-搞笑-惩戒-治愈-无女主】人人都怕谢范将军庙，但林澈不怕。不仅不怕，林澈还入庙给神像做了个S...",
       "status": "连载中",
-      "thumb_url": "https://p3-novel-sign.byteimg.com/novel-pic/p2o77dc21b13c98276188cb465efa7859e6~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797087183&x-signature=CFUSSY0qtrd%2BoFiOqMf%2BDkbx%2FgA%3D",
+      "thumb_url": "https://p3-novel-sign.byteimg.com/novel-pic/p2o77dc21b13c98276188cb465efa7859e6~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797172907&x-signature=HCv8lV55DBRbqzdnBxtum7cqUj0%3D",
       "book_url": "https://fanqienovel.com/page/7694181965406161982",
-      "rank_change": 2,
-      "history_days": 31
+      "rank_change": 1,
+      "history_days": 32
+    },
+    {
+      "rank": 29,
+      "book_id": "7678746037451770905",
+      "book_name": "穿成强取豪夺哑巴男主的作精女友",
+      "author": "叶不鸿",
+      "gender": "女频",
+      "primary_tag": "大小姐",
+      "secondary_tags": [
+        "豪门总裁",
+        "现代言情",
+        "豪门世家",
+        "作精"
+      ],
+      "all_tags": [
+        "大小姐",
+        "豪门总裁",
+        "现代言情",
+        "豪门世家",
+        "作精"
+      ],
+      "abstract": "【作精大小姐×缄默症高岭之花】（久别重逢+女配+克制疯批+高岭之花为爱当三）林听是京圈出了名的作精大...",
+      "status": "完结",
+      "thumb_url": "https://p3-novel-sign.byteimg.com/novel-pic/p2o936027128123608eddcc428442f67ad0~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797172909&x-signature=FT9ueVrR7G8s%2BblulKgGyMav%2FSM%3D",
+      "book_url": "https://fanqienovel.com/page/7678746037451770905",
+      "rank_change": -9,
+      "history_days": 21
     },
     {
       "rank": 30,
@@ -767,63 +797,90 @@
       ],
       "abstract": "【本书已签约实体出版：克苏鲁+琥珀流+反派+无系统+杀伐果断+黑色幽默+癫+单女主+序列收容】徐墨：...",
       "status": "连载中",
-      "thumb_url": "https://p3-novel-sign.byteimg.com/novel-pic/p2o46c2283e139d920988ff6fc3a1db1e26~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797087184&x-signature=OZh2vGtNz5%2FeCrOlNyDP7Bmz%2F0o%3D",
+      "thumb_url": "https://p3-novel-sign.byteimg.com/novel-pic/p2o46c2283e139d920988ff6fc3a1db1e26~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797172910&x-signature=9QVDBAtLjmajeHLahA0Lhl0GXs8%3D",
       "book_url": "https://fanqienovel.com/page/7592279900040465433",
       "rank_change": 0,
-      "history_days": 170
+      "history_days": 171
     },
     {
       "rank": 31,
-      "book_id": "7597745757453569048",
-      "book_name": "大学没毕业，你怎么登上福布斯了",
-      "author": "与天竞自由",
+      "book_id": "7698098514349280280",
+      "book_name": "法医开局，验尸发现女明星男儿身",
+      "author": "刀舞终结技",
       "gender": "男频",
-      "primary_tag": "都市种田",
+      "primary_tag": "悬疑灵异",
       "secondary_tags": [
-        "都市",
-        "重生"
+        "穿越",
+        "推理",
+        "开局",
+        "破案"
       ],
       "all_tags": [
-        "都市种田",
-        "都市",
-        "重生"
+        "悬疑灵异",
+        "穿越",
+        "推理",
+        "开局",
+        "破案"
       ],
-      "abstract": "【重生+无系统+全程逻辑在线+真实创业+人间清醒】（番茄第一更新王，绝不套娃，绝不AI）林渊重生回到...",
+      "abstract": "【反转】+【打脸】+【娱乐圈】张衡是冷门病理博士，每天处理无名尸体，直到觉醒【真相之眼】。当红女星意...",
       "status": "连载中",
-      "thumb_url": "https://p3-novel-sign.byteimg.com/novel-pic/2efa94e3563a3c3332e90d1619475673~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797087186&x-signature=zMLNmCMl6tI8VtDI7mJYwaRKOXM%3D",
-      "book_url": "https://fanqienovel.com/page/7597745757453569048",
-      "rank_change": 2,
-      "history_days": 12
+      "thumb_url": "https://p3-novel-sign.byteimg.com/novel-pic/p2o872acec4c57daa7b051f89a4e7149d06~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797172911&x-signature=JlVCZYi%2BbLK2otHvCQ27dsNbfD8%3D",
+      "book_url": "https://fanqienovel.com/page/7698098514349280280",
+      "rank_change": null,
+      "history_days": 7
     },
     {
       "rank": 32,
-      "book_id": "7701746603899505689",
-      "book_name": "我的植物人老婆醒后，咋成病娇了",
-      "author": "三桂今天只想摆烂",
+      "book_id": "7696876670300474430",
+      "book_name": "废物职业？我能在万物中插入0！",
+      "author": "就还行",
       "gender": "男频",
-      "primary_tag": "都市脑洞",
+      "primary_tag": "都市高武",
       "secondary_tags": [
-        "赘婿",
         "穿越",
-        "多女主",
-        "反派"
+        "无敌",
+        "无脑爽",
+        "副本"
       ],
       "all_tags": [
-        "都市脑洞",
-        "赘婿",
+        "都市高武",
         "穿越",
-        "多女主",
-        "反派"
+        "无敌",
+        "无脑爽",
+        "副本"
       ],
-      "abstract": "【穿书反派＋病娇女主＋偷听心声＋修罗场】穿成植物人女总裁的协议赘婿，为了避免老婆醒来后被秋后算账，楚...",
+      "abstract": "刚出评分，10万字完读30%+【都市高武+无敌+全民转职+全球数据化+主角开挂+无脑爽】这是一个全球...",
       "status": "连载中",
-      "thumb_url": "https://p3-novel-sign.byteimg.com/novel-pic/p2o321501882abd386376078e6b9f50a712~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797087187&x-signature=S1RDjcTneGPbDpQf4pJahSMWYIY%3D",
-      "book_url": "https://fanqienovel.com/page/7701746603899505689",
-      "rank_change": 0,
-      "history_days": 5
+      "thumb_url": "https://p3-novel-sign.byteimg.com/novel-pic/p2o964669f77d4dfb33d280b09242364718~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797172913&x-signature=7pf4bqnTD0QUinvmRkkNoOo7qlo%3D",
+      "book_url": "https://fanqienovel.com/page/7696876670300474430",
+      "rank_change": 4,
+      "history_days": 3
     },
     {
       "rank": 33,
+      "book_id": "7670623561408597016",
+      "book_name": "放弃顶级选调，你说想要去乡镇？",
+      "author": "我饿饿饿饿饿了",
+      "gender": "男频",
+      "primary_tag": "都市日常",
+      "secondary_tags": [
+        "重生",
+        "仕途"
+      ],
+      "all_tags": [
+        "都市日常",
+        "重生",
+        "仕途"
+      ],
+      "abstract": "[评分刚出，懂得都懂。100%纯手搓！200万字正在连载同类型作品保障！]重回2005前世，苏鸣按部...",
+      "status": "连载中",
+      "thumb_url": "https://p9-novel-sign.byteimg.com/novel-pic/p2o16ef8fe673948eee0d5053ada1ce6647~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797172914&x-signature=ETJZBgzUGQuRf2GcBtlvSt1WSsE%3D",
+      "book_url": "https://fanqienovel.com/page/7670623561408597016",
+      "rank_change": -7,
+      "history_days": 8
+    },
+    {
+      "rank": 34,
       "book_id": "6985246250434038815",
       "book_name": "北派盗墓笔记",
       "author": "云峰",
@@ -844,37 +901,10 @@
       ],
       "abstract": "【已实体出版，线上平台有售】【北派笔记 横屏剧已上线】【盗墓+悬疑+鉴宝】我是一个东北山村的穷小子，...",
       "status": "连载中",
-      "thumb_url": "https://p9-novel-sign.byteimg.com/novel-pic/c947e7567fa8646dace2755ec6f436b1~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797087189&x-signature=hVR6K6%2BrN2KsgXrjrplP4bH%2BU6k%3D",
+      "thumb_url": "https://p6-novel-sign.byteimg.com/novel-pic/c947e7567fa8646dace2755ec6f436b1~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797172916&x-signature=tDNO3w7pybrndqOvb%2BLl2eJMH%2B0%3D",
       "book_url": "https://fanqienovel.com/page/6985246250434038815",
-      "rank_change": 1,
-      "history_days": 152
-    },
-    {
-      "rank": 34,
-      "book_id": "7678199696703114264",
-      "book_name": "全民副本：我能打造九九八十一难",
-      "author": "嫁纱",
-      "gender": "男频",
-      "primary_tag": "都市高武",
-      "secondary_tags": [
-        "穿越",
-        "学霸",
-        "校花",
-        "副本"
-      ],
-      "all_tags": [
-        "都市高武",
-        "穿越",
-        "学霸",
-        "校花",
-        "副本"
-      ],
-      "abstract": "（评分刚出。）怪物无法被杀死。能对付怪物的，只有副本。苏牧穿越到全民副本的世界。这个世界，灾难降临数...",
-      "status": "连载中",
-      "thumb_url": "https://p6-novel-sign.byteimg.com/novel-pic/p2oe171fb0bf48541ba7dc2701292073cd2~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797087190&x-signature=UgUkFipgUPmTzliw8vk2zA7np9M%3D",
-      "book_url": "https://fanqienovel.com/page/7678199696703114264",
-      "rank_change": 4,
-      "history_days": 34
+      "rank_change": -1,
+      "history_days": 153
     },
     {
       "rank": 35,
@@ -898,91 +928,89 @@
       ],
       "abstract": "穿越到诡异横行的异界，林恩发现自己成了一尊神力枯竭，即将消散的野鸡伪神。教堂外，不可名状的恐怖怪物正...",
       "status": "连载中",
-      "thumb_url": "https://p6-novel-sign.byteimg.com/novel-pic/p2o38e0ac3221c93d255029503b040bb825~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797087191&x-signature=OE999NKYAaIz1qwXAeKe3sUr73w%3D",
+      "thumb_url": "https://p3-novel-sign.byteimg.com/novel-pic/p2o38e0ac3221c93d255029503b040bb825~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797172917&x-signature=X3Y0UYmCfpXu3EnvqN6GmC75emY%3D",
       "book_url": "https://fanqienovel.com/page/7654593151348247614",
       "rank_change": 0,
-      "history_days": 63
+      "history_days": 64
     },
     {
       "rank": 36,
-      "book_id": "7696876670300474430",
-      "book_name": "废物职业？我能在万物中插入0！",
-      "author": "就还行",
+      "book_id": "7678199696703114264",
+      "book_name": "全民副本：我能打造九九八十一难",
+      "author": "嫁纱",
       "gender": "男频",
       "primary_tag": "都市高武",
       "secondary_tags": [
         "穿越",
-        "无敌",
-        "无脑爽",
+        "学霸",
+        "校花",
         "副本"
       ],
       "all_tags": [
         "都市高武",
         "穿越",
-        "无敌",
-        "无脑爽",
+        "学霸",
+        "校花",
         "副本"
       ],
-      "abstract": "刚出评分，10万字完读30%+【都市高武+无敌+全民转职+全球数据化+主角开挂+无脑爽】这是一个全球...",
+      "abstract": "（评分刚出。）怪物无法被杀死。能对付怪物的，只有副本。苏牧穿越到全民副本的世界。这个世界，灾难降临数...",
       "status": "连载中",
-      "thumb_url": "https://p3-novel-sign.byteimg.com/novel-pic/p2o964669f77d4dfb33d280b09242364718~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797087193&x-signature=KZ4URkNqsk%2FPs1kT9Y7kVajkFDk%3D",
-      "book_url": "https://fanqienovel.com/page/7696876670300474430",
-      "rank_change": 8,
-      "history_days": 2
+      "thumb_url": "https://p3-novel-sign.byteimg.com/novel-pic/p2oe171fb0bf48541ba7dc2701292073cd2~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797172919&x-signature=6Tf0TjAdm9vBhFgxNqQz0RPGtqc%3D",
+      "book_url": "https://fanqienovel.com/page/7678199696703114264",
+      "rank_change": -2,
+      "history_days": 35
     },
     {
       "rank": 37,
-      "book_id": "7693938460234632216",
-      "book_name": "恋综摆烂，却被京圈大小姐赖上了",
-      "author": "辉皇皇",
-      "gender": "男频",
-      "primary_tag": "都市脑洞",
-      "secondary_tags": [
-        "系统",
-        "穿越",
-        "娱乐圈",
-        "直播"
-      ],
-      "all_tags": [
-        "都市脑洞",
-        "系统",
-        "穿越",
-        "娱乐圈",
-        "直播"
-      ],
-      "abstract": "【娱乐圈+选择性摆烂+单女主+纯爱小甜文】陈逸穿越成小糊咖一年，刷系统攒够老本，果断离开公司。活着就...",
-      "status": "连载中",
-      "thumb_url": "https://p6-novel-sign.byteimg.com/novel-pic/p2o1acfa185981363f2f6025a42937adcfe~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797087194&x-signature=qIEXAGY3f4cVG7ZjuGZK1iTO%2FZs%3D",
-      "book_url": "https://fanqienovel.com/page/7693938460234632216",
-      "rank_change": -1,
-      "history_days": 18
-    },
-    {
-      "rank": 38,
-      "book_id": "7256784068786785336",
-      "book_name": "诡舍",
-      "author": "夜来风雨声丶",
+      "book_id": "7706470348379655230",
+      "book_name": "开局诡宅，我被乘客当成厉诡",
+      "author": "一一五七",
       "gender": "男频",
       "primary_tag": "悬疑脑洞",
       "secondary_tags": [
-        "无限流",
+        "穿越",
         "灵异",
-        "单女主",
-        "1v1"
+        "求生",
+        "开局"
       ],
       "all_tags": [
         "悬疑脑洞",
-        "无限流",
+        "穿越",
         "灵异",
-        "单女主",
-        "1v1"
+        "求生",
+        "开局"
       ],
-      "abstract": "【无限流+微惊悚+求生+单女主】一辆没有司机的大巴，载着一群被诅咒的人，去往了一间黑色的诡舍……诡舍...",
-      "status": "完结",
-      "thumb_url": "https://p9-novel-sign.byteimg.com/novel-pic/p2ob67b9e86ddf3a2d6293a37e7895331a6~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797087196&x-signature=5F%2FUk5cPQ8%2FqcEjpZN593a7bVv4%3D",
-      "book_url": "https://fanqienovel.com/page/7256784068786785336",
-      "rank_change": 1,
-      "history_days": 228
+      "abstract": "普通社畜，郊外却有一栋顶级庄园。穷诡附身的林依靠着对不看见的诡异视而不见，在庄园生活了两个月。离职当...",
+      "status": "连载中",
+      "thumb_url": "https://p9-novel-sign.byteimg.com/novel-pic/p2o2ec7f300db1b197aba111d788ab7fefb~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797172920&x-signature=SxCb9G5sz%2BQ6IhefmECjnoNsfLI%3D",
+      "book_url": "https://fanqienovel.com/page/7706470348379655230",
+      "rank_change": 7,
+      "history_days": 2
+    },
+    {
+      "rank": 38,
+      "book_id": "7691278216752811033",
+      "book_name": "我全身瘫痪，系统让我锻炼身体？",
+      "author": "可怜的杰瑞",
+      "gender": "男频",
+      "primary_tag": "都市高武",
+      "secondary_tags": [
+        "系统",
+        "穿越",
+        "都市异能"
+      ],
+      "all_tags": [
+        "都市高武",
+        "系统",
+        "穿越",
+        "都市异能"
+      ],
+      "abstract": "【高武+超凡+异能大杂烩+系统】【刚开分，会涨的】陈尘一不小心穿越到了全民超凡世界。坏消息:全身瘫痪...",
+      "status": "连载中",
+      "thumb_url": "https://p3-novel-sign.byteimg.com/novel-pic/p2oefbb4ba4373c64c6290f2a9e3a536789~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797172921&x-signature=i3gmoypvBfAsM65PUptw8jVeAXg%3D",
+      "book_url": "https://fanqienovel.com/page/7691278216752811033",
+      "rank_change": -13,
+      "history_days": 15
     },
     {
       "rank": 39,
@@ -1006,13 +1034,94 @@
       ],
       "abstract": "【全民职业觉醒】+【唯一EX 职业】+【无系统】+【升级流】+【多顶级天赋词条】+【爽文】系统降临，...",
       "status": "连载中",
-      "thumb_url": "https://p9-novel-sign.byteimg.com/novel-pic/p2o2cb69dec7d364dfd344aed216ddb2d87~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797087197&x-signature=ZJQEkPit80a3rLC3Uuxb1fW66ME%3D",
+      "thumb_url": "https://p3-novel-sign.byteimg.com/novel-pic/p2o2cb69dec7d364dfd344aed216ddb2d87~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797172923&x-signature=kgFs1lgWPk52cXA00oOnVRl2L38%3D",
       "book_url": "https://fanqienovel.com/page/7666965658051021886",
-      "rank_change": 4,
-      "history_days": 58
+      "rank_change": 0,
+      "history_days": 59
     },
     {
       "rank": 40,
+      "book_id": "7684910133960264766",
+      "book_name": "中式恐怖降临，我用阴德升级万物",
+      "author": "一三",
+      "gender": "男频",
+      "primary_tag": "悬疑脑洞",
+      "secondary_tags": [
+        "末世",
+        "灵异",
+        "惊悚游戏",
+        "规则怪谈"
+      ],
+      "all_tags": [
+        "悬疑脑洞",
+        "末世",
+        "灵异",
+        "惊悚游戏",
+        "规则怪谈"
+      ],
+      "abstract": "【全网唯一中式庇护所！】【民俗序列】【纯手写】（恐怖末世+惊悚求生+中式庇护所升级+微恐+囤物资发育...",
+      "status": "连载中",
+      "thumb_url": "https://p9-novel-sign.byteimg.com/novel-pic/p2oe41341cdf14c095da510ca075591162a~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797172924&x-signature=YdSlKdh16Jgd7wciK9714OFYQ2g%3D",
+      "book_url": "https://fanqienovel.com/page/7684910133960264766",
+      "rank_change": null,
+      "history_days": 3
+    },
+    {
+      "rank": 41,
+      "book_id": "7693938460234632216",
+      "book_name": "恋综摆烂，却被京圈大小姐赖上了",
+      "author": "辉皇皇",
+      "gender": "男频",
+      "primary_tag": "都市脑洞",
+      "secondary_tags": [
+        "系统",
+        "穿越",
+        "娱乐圈",
+        "直播"
+      ],
+      "all_tags": [
+        "都市脑洞",
+        "系统",
+        "穿越",
+        "娱乐圈",
+        "直播"
+      ],
+      "abstract": "【娱乐圈+选择性摆烂+单女主+纯爱小甜文】陈逸穿越成小糊咖一年，刷系统攒够老本，果断离开公司。活着就...",
+      "status": "连载中",
+      "thumb_url": "https://p9-novel-sign.byteimg.com/novel-pic/p2o1acfa185981363f2f6025a42937adcfe~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797172925&x-signature=7qCl0JrExUFwfpDmiaZpsddtleE%3D",
+      "book_url": "https://fanqienovel.com/page/7693938460234632216",
+      "rank_change": -4,
+      "history_days": 19
+    },
+    {
+      "rank": 42,
+      "book_id": "7256784068786785336",
+      "book_name": "诡舍",
+      "author": "夜来风雨声丶",
+      "gender": "男频",
+      "primary_tag": "悬疑脑洞",
+      "secondary_tags": [
+        "无限流",
+        "灵异",
+        "单女主",
+        "1v1"
+      ],
+      "all_tags": [
+        "悬疑脑洞",
+        "无限流",
+        "灵异",
+        "单女主",
+        "1v1"
+      ],
+      "abstract": "【无限流+微惊悚+求生+单女主】一辆没有司机的大巴，载着一群被诅咒的人，去往了一间黑色的诡舍……诡舍...",
+      "status": "完结",
+      "thumb_url": "https://p3-novel-sign.byteimg.com/novel-pic/p2ob67b9e86ddf3a2d6293a37e7895331a6~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797172927&x-signature=2GA28w9AzZDa447AJdyK%2BB%2BCFzw%3D",
+      "book_url": "https://fanqienovel.com/page/7256784068786785336",
+      "rank_change": -4,
+      "history_days": 229
+    },
+    {
+      "rank": 43,
       "book_id": "7695377960701791256",
       "book_name": "庇护村庄刚致富，村民就想换野神",
       "author": "一棵快乐不老松",
@@ -1033,40 +1142,13 @@
       ],
       "abstract": "【脑洞+种田+爽文+系统+词条】苏尘穿越乱世成破庙神像，绑定【万灵香火成神系统】！三个月降甘霖、驱凶...",
       "status": "连载中",
-      "thumb_url": "https://p9-novel-sign.byteimg.com/novel-pic/p2o5bd43515967d833587896869719c41b5~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797087198&x-signature=aD4mGqPx%2BDjkEwaGWTAuByDtldU%3D",
+      "thumb_url": "https://p9-novel-sign.byteimg.com/novel-pic/p2o5bd43515967d833587896869719c41b5~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797172929&x-signature=%2B%2BDVLP35Hx8Tte7WeO9F0ITArLg%3D",
       "book_url": "https://fanqienovel.com/page/7695377960701791256",
-      "rank_change": 0,
-      "history_days": 21
+      "rank_change": -3,
+      "history_days": 22
     },
     {
-      "rank": 41,
-      "book_id": "7228940788351110182",
-      "book_name": "系统赋我长生，我熬死了所有人",
-      "author": "一只榴莲3号",
-      "gender": "男频",
-      "primary_tag": "玄幻脑洞",
-      "secondary_tags": [
-        "系统",
-        "穿越",
-        "架空",
-        "东方玄幻"
-      ],
-      "all_tags": [
-        "玄幻脑洞",
-        "系统",
-        "穿越",
-        "架空",
-        "东方玄幻"
-      ],
-      "abstract": "【实体书《不死帝师》已上市，各大平台有售！】以生命之外的身份，去观察时间长河中修仙者的红尘情仇。　　...",
-      "status": "连载中",
-      "thumb_url": "https://p3-novel-sign.byteimg.com/novel-pic/p2o129beb2268aa16669806533810deddfb~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797087200&x-signature=UeXNHzfBefVN33L6gBODLd0p9iY%3D",
-      "book_url": "https://fanqienovel.com/page/7228940788351110182",
-      "rank_change": 5,
-      "history_days": 192
-    },
-    {
-      "rank": 42,
+      "rank": 44,
       "book_id": "7683923182574652478",
       "book_name": "神雕杨过：我以九阴九阳压天下！",
       "author": "边庭雪",
@@ -1087,96 +1169,13 @@
       ],
       "abstract": "一觉醒来，成了杨过。好在，他从出生便带着前世记忆。原本只想安安稳稳长大，顺手改改命，弥补遗憾。直到他...",
       "status": "连载中",
-      "thumb_url": "https://p3-novel-sign.byteimg.com/novel-pic/p2o55c4290d9c3ef0c9734c4cfbd51d7a42~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797087202&x-signature=L%2BZzJxI856p3ZnqKRfJJqcsQT8E%3D",
+      "thumb_url": "https://p9-novel-sign.byteimg.com/novel-pic/p2o55c4290d9c3ef0c9734c4cfbd51d7a42~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797172930&x-signature=6MDbPUMDyZwnqiiqT6V9EdZBzK8%3D",
       "book_url": "https://fanqienovel.com/page/7683923182574652478",
-      "rank_change": -5,
-      "history_days": 49
-    },
-    {
-      "rank": 43,
-      "book_id": "7703205532105985048",
-      "book_name": "民国：留学苏德，执教黄埔一期！",
-      "author": "北宫七瑶",
-      "gender": "男频",
-      "primary_tag": "抗战谍战",
-      "secondary_tags": [
-        "穿越",
-        "民国",
-        "魂穿",
-        "衍生"
-      ],
-      "all_tags": [
-        "抗战谍战",
-        "穿越",
-        "民国",
-        "魂穿",
-        "衍生"
-      ],
-      "abstract": "同人叠甲：【人间正道是沧桑】+【雪豹】+【金陵十三钗】+【亮剑】在线等，怎么教导黄埔一期这群大佬?阎...",
-      "status": "连载中",
-      "thumb_url": "https://p6-novel-sign.byteimg.com/novel-pic/p2ofd5608871d8f022188cfa60b4d1fb23b~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797087203&x-signature=6CCXlxarApOciPUh5Rg9K%2F6jrrA%3D",
-      "book_url": "https://fanqienovel.com/page/7703205532105985048",
-      "rank_change": 6,
-      "history_days": 9
-    },
-    {
-      "rank": 44,
-      "book_id": "7706470348379655230",
-      "book_name": "开局诡宅，我被乘客当成厉诡",
-      "author": "一一五七",
-      "gender": "男频",
-      "primary_tag": "悬疑脑洞",
-      "secondary_tags": [
-        "穿越",
-        "灵异",
-        "求生",
-        "开局"
-      ],
-      "all_tags": [
-        "悬疑脑洞",
-        "穿越",
-        "灵异",
-        "求生",
-        "开局"
-      ],
-      "abstract": "普通社畜，郊外却有一栋顶级庄园。穷诡附身的林依靠着对不看见的诡异视而不见，在庄园生活了两个月。离职当...",
-      "status": "连载中",
-      "thumb_url": "https://p3-novel-sign.byteimg.com/novel-pic/p2o2ec7f300db1b197aba111d788ab7fefb~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797087204&x-signature=p67z1QhukOTIqZBukxTMj6KGwms%3D",
-      "book_url": "https://fanqienovel.com/page/7706470348379655230",
-      "rank_change": "new",
-      "history_days": 1
+      "rank_change": -2,
+      "history_days": 50
     },
     {
       "rank": 45,
-      "book_id": "7681650827315907608",
-      "book_name": "上朝第一天，吃瓜自爆我女扮男装",
-      "author": "悠悠哉又哉",
-      "gender": "女频",
-      "primary_tag": "都市脑洞",
-      "secondary_tags": [
-        "古言脑洞",
-        "古代言情",
-        "系统",
-        "穿越",
-        "团宠"
-      ],
-      "all_tags": [
-        "都市脑洞",
-        "古言脑洞",
-        "古代言情",
-        "系统",
-        "穿越",
-        "团宠"
-      ],
-      "abstract": "【读心+吃瓜+团宠+上朝+改国运】沈安心替兄上朝第一天，带她穿越而来的系统终于加载成功。系统自称猹猹...",
-      "status": "连载中",
-      "thumb_url": "https://p3-novel-sign.byteimg.com/novel-pic/p2o27dfa2dc6fd59540106e525a028dae6f~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797087205&x-signature=XrBw%2FaqEAsMHS7LgpsnzncyknBI%3D",
-      "book_url": "https://fanqienovel.com/page/7681650827315907608",
-      "rank_change": -3,
-      "history_days": 24
-    },
-    {
-      "rank": 46,
       "book_id": "7259957689197792297",
       "book_name": "开局停职？我转投纪委调查组",
       "author": "江门二爷",
@@ -1197,40 +1196,13 @@
       ],
       "abstract": "领导被查，女友劈腿；小人排挤，被迫停职。杨东开局迎来至暗时刻，却万万想不到，人生轨迹竟然因为一通电话...",
       "status": "连载中",
-      "thumb_url": "https://p9-novel-sign.byteimg.com/novel-pic/31efd2153499a33cae8fe6039c290dd8~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797087207&x-signature=3tPujsWdy0EDUfblMYa8eIJbhqs%3D",
+      "thumb_url": "https://p3-novel-sign.byteimg.com/novel-pic/31efd2153499a33cae8fe6039c290dd8~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797172931&x-signature=yOuLL6%2BJzHLpTFrMWGhZBOr%2Fyk8%3D",
       "book_url": "https://fanqienovel.com/page/7259957689197792297",
       "rank_change": 1,
-      "history_days": 103
+      "history_days": 104
     },
     {
-      "rank": 47,
-      "book_id": "7685271683908783129",
-      "book_name": "重生92：隔壁天仙成了小尾巴",
-      "author": "麻飞升仙",
-      "gender": "男频",
-      "primary_tag": "都市脑洞",
-      "secondary_tags": [
-        "系统",
-        "重生",
-        "单女主",
-        "1v1"
-      ],
-      "all_tags": [
-        "都市脑洞",
-        "系统",
-        "重生",
-        "单女主",
-        "1v1"
-      ],
-      "abstract": "高完读，漫剧火爆（二三季因为短剧改制审核中）【正能量】【顺应时代】【轻松治愈】【非无脑爽文】【单女主...",
-      "status": "连载中",
-      "thumb_url": "https://p9-novel-sign.byteimg.com/novel-pic/p2ocfd9b5fb6e45461f39d8621eda9d3c94~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797087208&x-signature=pJ%2FxvkYH7q4fXiL3g3rglu8K%2BUg%3D",
-      "book_url": "https://fanqienovel.com/page/7685271683908783129",
-      "rank_change": 1,
-      "history_days": 5
-    },
-    {
-      "rank": 48,
+      "rank": 46,
       "book_id": "7357975803398720537",
       "book_name": "死亡游戏：开局欺诈师，假扮神明",
       "author": "暴力紫皮人",
@@ -1251,56 +1223,116 @@
       ],
       "abstract": "【爽文+烧脑+慢热+智战+超多反转】“当我以为死亡就是终点时，睁开眼才发现死亡不过是新的开始。”林御...",
       "status": "连载中",
-      "thumb_url": "https://p3-novel-sign.byteimg.com/novel-pic/p2o299ac7c1306997d7aa5d28120ebf473d~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797087210&x-signature=%2FYtKnxZK1KvCfl7NL%2FZi0xRoPG8%3D",
+      "thumb_url": "https://p6-novel-sign.byteimg.com/novel-pic/p2o299ac7c1306997d7aa5d28120ebf473d~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797172933&x-signature=8srGHgs%2BKh7wq7jvCYhtYKOGF4c%3D",
       "book_url": "https://fanqienovel.com/page/7357975803398720537",
-      "rank_change": null,
-      "history_days": 9
+      "rank_change": 2,
+      "history_days": 10
+    },
+    {
+      "rank": 47,
+      "book_id": "7673521851523419198",
+      "book_name": "游走神话时代，开局拜师道门天师",
+      "author": "六个大脑瓜",
+      "gender": "男频",
+      "primary_tag": "都市修真",
+      "secondary_tags": [
+        "穿越",
+        "开局",
+        "捉鬼",
+        "风水秘术"
+      ],
+      "all_tags": [
+        "都市修真",
+        "穿越",
+        "开局",
+        "捉鬼",
+        "风水秘术"
+      ],
+      "abstract": "一枚古钟，赋予了陈川进入神话时代的能力。　　自现代穿梭过去。　　曾与天师镇妖龙，　　曾随观音往灵山，...",
+      "status": "连载中",
+      "thumb_url": "https://p3-novel-sign.byteimg.com/novel-pic/p2o3d191ebe6f0db6e148fa61691f2c7ef7~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797172935&x-signature=Lz44CikyZ40ctKQA%2F9yvMZZon9k%3D",
+      "book_url": "https://fanqienovel.com/page/7673521851523419198",
+      "rank_change": "new",
+      "history_days": 1
+    },
+    {
+      "rank": 48,
+      "book_id": "7228940788351110182",
+      "book_name": "系统赋我长生，我熬死了所有人",
+      "author": "一只榴莲3号",
+      "gender": "男频",
+      "primary_tag": "玄幻脑洞",
+      "secondary_tags": [
+        "系统",
+        "穿越",
+        "架空",
+        "东方玄幻"
+      ],
+      "all_tags": [
+        "玄幻脑洞",
+        "系统",
+        "穿越",
+        "架空",
+        "东方玄幻"
+      ],
+      "abstract": "【实体书《不死帝师》已上市，各大平台有售！】以生命之外的身份，去观察时间长河中修仙者的红尘情仇。　　...",
+      "status": "连载中",
+      "thumb_url": "https://p6-novel-sign.byteimg.com/novel-pic/p2o129beb2268aa16669806533810deddfb~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797172937&x-signature=PpwQnhJ6kZFWrAtlTECthj%2F%2FC3Y%3D",
+      "book_url": "https://fanqienovel.com/page/7228940788351110182",
+      "rank_change": -7,
+      "history_days": 193
     },
     {
       "rank": 49,
-      "book_id": "7573616392256097305",
-      "book_name": "改运奇书",
-      "author": "写",
+      "book_id": "7685271683908783129",
+      "book_name": "重生92：隔壁天仙成了小尾巴",
+      "author": "麻飞升仙",
       "gender": "男频",
       "primary_tag": "都市脑洞",
       "secondary_tags": [
-        "校花"
+        "系统",
+        "重生",
+        "单女主",
+        "1v1"
       ],
       "all_tags": [
         "都市脑洞",
-        "校花"
+        "系统",
+        "重生",
+        "单女主",
+        "1v1"
       ],
-      "abstract": "这不过是一本普通的网络小说，没有书友说得那么神！你之所以能点击阅读，无非是你已经开始走运了。当你从第...",
-      "status": "完结",
-      "thumb_url": "https://p6-novel-sign.byteimg.com/novel-pic/p2od77270396e84be50085def55e53ad9b0~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797087211&x-signature=o1OEHJlf%2FzRB2Mo1rSKYyds0Pu4%3D",
-      "book_url": "https://fanqienovel.com/page/7573616392256097305",
-      "rank_change": 1,
-      "history_days": 38
+      "abstract": "高完读，漫剧火爆（二三季因为短剧改制审核中）【正能量】【顺应时代】【轻松治愈】【非无脑爽文】【单女主...",
+      "status": "连载中",
+      "thumb_url": "https://p6-novel-sign.byteimg.com/novel-pic/p2ocfd9b5fb6e45461f39d8621eda9d3c94~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797172938&x-signature=mfbKbPRe1WVtS1dMDVYjnXdQXH8%3D",
+      "book_url": "https://fanqienovel.com/page/7685271683908783129",
+      "rank_change": -2,
+      "history_days": 6
     },
     {
       "rank": 50,
-      "book_id": "7697291286692252697",
-      "book_name": "中奖一个亿，回县城躺平香艳人生",
-      "author": "会飞的猪zz",
+      "book_id": "7694087107047869465",
+      "book_name": "我叫九江，李景隆那个九江！",
+      "author": "绕指烟寒",
       "gender": "男频",
-      "primary_tag": "都市脑洞",
+      "primary_tag": "历史古代",
       "secondary_tags": [
-        "神豪",
-        "多女主",
-        "打脸"
+        "穿越",
+        "明朝",
+        "魂穿"
       ],
       "all_tags": [
-        "都市脑洞",
-        "神豪",
-        "多女主",
-        "打脸"
+        "历史古代",
+        "穿越",
+        "明朝",
+        "魂穿"
       ],
-      "abstract": "陈言原本是一个在大城市工作的996牛马。可一张一个亿的彩票改变了他的人生。他本打算辞掉工作回老家县城...",
+      "abstract": "我舅爷是洪武皇帝，父亲是国公，表叔是最稳太子，你让我别拽？有哪条大明律规定人是不可以拽的？拽犯大明律...",
       "status": "连载中",
-      "thumb_url": "https://p3-novel-sign.byteimg.com/novel-pic/p2o67120c595c69978a58900f4433eb11d1~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797087213&x-signature=nuuqtNd3RkcKyDMj9C123aJF7sE%3D",
-      "book_url": "https://fanqienovel.com/page/7697291286692252697",
-      "rank_change": -22,
-      "history_days": 3
+      "thumb_url": "https://p6-novel-sign.byteimg.com/novel-pic/p2o81446720d7d35c312b4e2d1e42ae4ed2~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1797172939&x-signature=u3TuI8G3bMqgxGZRPHa%2BOhw749Y%3D",
+      "book_url": "https://fanqienovel.com/page/7694087107047869465",
+      "rank_change": null,
+      "history_days": 18
     }
   ]
 }
